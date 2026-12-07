@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hourlapse.dexware.app/sitemap.xml

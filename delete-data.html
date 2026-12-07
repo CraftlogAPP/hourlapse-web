@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Delete your data – Hourlapse</title>
+<meta name="description" content="How to delete your data from the Hourlapse app – on your device and at the purchase service." />
+<meta name="theme-color" content="#0B0D10" />
+<meta name="color-scheme" content="dark" />
+<link rel="canonical" href="https://hourlapse.dexware.app/delete-data.html" />
+<link rel="alternate" hreflang="en" href="https://hourlapse.dexware.app/delete-data.html" />
+<link rel="alternate" hreflang="de" href="https://hourlapse.dexware.app/de/daten-loeschen.html" />
+
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Delete your data – Hourlapse" />
+<meta property="og:description" content="How to delete your data from the Hourlapse app – on your device and at the purchase service." />
+<meta property="og:url" content="https://hourlapse.dexware.app/delete-data.html" />
+<meta property="og:image" content="https://hourlapse.dexware.app/assets/og.png" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+<style>
+@font-face { font-family:'Inter'; src:url('/assets/inter-latin-var.woff2') format('woff2'); font-weight:100 900; font-display:swap; }
+:root { --bg:#0B0D10; --card:#14171C; --hoch:#1B1F26; --rand:#262B33; --text:#F2F4F7; --muted:#9AA3AE; --or:#FF8A3D; --or-hell:#FFB078; --or-soft:#3A2212; --vi:#9C8CFF; --gruen:#3DDC97; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { -webkit-text-size-adjust:100%; }
+body { background:var(--bg); color:var(--text); font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased; }
+a { color:var(--or-hell); }
+::selection { background:var(--or); color:#1A0C02; }
+.wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
+.schmal { max-width:760px; }
+header.kopf { display:flex; align-items:center; justify-content:space-between; padding:22px 0; }
+.marke { display:flex; align-items:center; gap:12px; color:var(--text); text-decoration:none; font-weight:800; font-size:19px; letter-spacing:-.2px; }
+.marke img { width:38px; height:38px; border-radius:10px; box-shadow:0 0 0 1px rgba(255,255,255,.12); }
+.kopf nav a { color:var(--muted); text-decoration:none; font-size:15px; margin-left:22px; }
+.kopf nav a:hover { color:var(--text); }
+.kopf nav a.sprache { border:1px solid var(--rand); border-radius:8px; padding:3px 9px; font-weight:700; }
+@media (max-width:640px){ .kopf nav a:not(.sprache) { display:none; } }
+.held { position:relative; display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:center; padding:40px 0 70px; }
+.held::before { content:''; position:absolute; right:6%; top:2%; width:520px; height:520px; border-radius:50%; background:radial-gradient(circle, rgba(255,138,61,.22), rgba(226,85,140,.10) 45%, transparent 70%); z-index:-1; pointer-events:none; }
+@media (max-width:880px){ .held { grid-template-columns:1fr; gap:40px; padding-top:12px; } .held::before { right:-30%; } }
+.pille { display:inline-block; background:var(--or-soft); color:var(--or-hell); font-weight:700; font-size:14px; padding:6px 12px; border-radius:999px; margin-bottom:18px; }
+h1 { font-size:54px; line-height:1.06; letter-spacing:-1.6px; font-weight:850; text-wrap:balance; }
+h1 .farbe { background:linear-gradient(90deg,#FFB078,#FF8A3D 40%,#E2558C 75%,#9C8CFF); -webkit-background-clip:text; background-clip:text; color:transparent; }
+@media (max-width:520px){ h1 { font-size:38px; letter-spacing:-1px; } }
+.lead { color:var(--muted); font-size:19px; margin:18px 0 28px; text-wrap:pretty; max-width:560px; }
+.knoepfe { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.knopf { display:inline-flex; align-items:center; gap:10px; background:var(--or); color:#1A0C02; font-weight:800; text-decoration:none; padding:14px 22px; border-radius:14px; font-size:17px; }
+.knopf.aus { background:var(--hoch); color:var(--muted); cursor:default; }
+.vertrauen { display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:22px; color:var(--muted); font-size:15px; }
+.vertrauen span::before { content:'✓'; color:var(--or); font-weight:800; margin-right:7px; }
+.telefon { justify-self:center; width:300px; max-width:80vw; aspect-ratio:9/19.5; border-radius:42px; padding:10px; background:#050608; box-shadow:0 0 0 1px #2A2F37, 0 30px 80px rgba(0,0,0,.6), 0 0 140px rgba(255,138,61,.12); transform:rotate(2deg); }
+.telefon img, .telefon .leer { width:100%; height:100%; object-fit:cover; object-position:top; border-radius:32px; display:block; background:var(--card); }
+.telefon .leer { display:flex; align-items:center; justify-content:center; }
+.telefon .leer img { width:46%; height:auto; border-radius:22%; background:none; }
+section { padding:56px 0; }
+h2 { font-size:34px; line-height:1.18; letter-spacing:-.7px; font-weight:820; text-wrap:balance; margin-bottom:10px; }
+.unter { color:var(--muted); font-size:18px; max-width:660px; margin-bottom:30px; text-wrap:pretty; }
+.raster { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+@media (max-width:900px){ .raster { grid-template-columns:repeat(2,1fr); } }
+@media (max-width:600px){ .raster { grid-template-columns:1fr; } }
+.karte { background:var(--card); border:1px solid var(--rand); border-radius:18px; padding:22px; }
+.karte .sym { width:44px; height:44px; border-radius:12px; background:var(--or-soft); color:var(--or); display:flex; align-items:center; justify-content:center; font-size:22px; margin-bottom:14px; }
+.karte h3 { font-size:18px; font-weight:760; margin-bottom:6px; }
+.karte p { color:var(--muted); font-size:16px; }
+.pro-mark { display:inline-block; font-size:11.5px; font-weight:850; color:#2A1A00; background:#FFC24D; border-radius:6px; padding:1px 6px; margin-left:6px; vertical-align:2px; }
+.bilder { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+@media (max-width:760px){ .bilder { grid-template-columns:1fr; justify-items:center; } }
+.bilder figure { text-align:center; }
+.bilder .telefon { width:250px; transform:none; }
+.bilder figcaption { color:var(--muted); font-size:15px; margin-top:14px; }
+.schritte { counter-reset:s; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+@media (max-width:760px){ .schritte { grid-template-columns:1fr; } }
+.schritte .karte::before { counter-increment:s; content:counter(s); display:flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:50%; background:var(--or); color:#1A0C02; font-weight:850; margin-bottom:12px; }
+.motive { display:flex; flex-wrap:wrap; gap:10px; }
+.motive span { background:var(--card); border:1px solid var(--rand); border-radius:999px; padding:8px 14px; font-size:15px; }
+.motive b { color:var(--or-hell); font-weight:700; margin-left:6px; }
+.preise { display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:880px; }
+@media (max-width:700px){ .preise { grid-template-columns:1fr; } }
+.preis { background:var(--card); border:1px solid var(--rand); border-radius:20px; padding:26px; }
+.preis.pro { border-color:var(--or); box-shadow:0 0 0 1px var(--or) inset; }
+.preis h3 { font-size:20px; font-weight:800; }
+.betrag { font-size:32px; font-weight:850; letter-spacing:-.8px; margin:10px 0 2px; }
+.betrag small { font-size:16px; color:var(--muted); font-weight:600; letter-spacing:0; }
+.preis ul { list-style:none; margin-top:16px; }
+.preis li { padding:7px 0 7px 28px; position:relative; font-size:16px; }
+.preis li::before { content:'✓'; position:absolute; left:2px; color:var(--or); font-weight:800; }
+.klein { color:var(--muted); font-size:14px; margin-top:12px; }
+.faq details { background:var(--card); border:1px solid var(--rand); border-radius:14px; padding:16px 20px; margin-bottom:10px; max-width:880px; }
+.faq summary { cursor:pointer; font-weight:700; font-size:17px; list-style:none; }
+.faq summary::-webkit-details-marker { display:none; }
+.faq summary::after { content:'+'; float:right; color:var(--or); font-weight:800; }
+.faq details[open] summary::after { content:'–'; }
+.faq details p { color:var(--muted); margin-top:10px; font-size:16px; }
+footer { border-top:1px solid var(--rand); margin-top:40px; padding:30px 0 50px; color:var(--muted); font-size:15px; }
+footer .reihe { display:flex; flex-wrap:wrap; gap:10px 22px; align-items:center; justify-content:space-between; }
+footer nav a { color:var(--muted); margin-right:18px; text-decoration:none; }
+footer nav a:hover { color:var(--text); }
+.recht h1 { font-size:34px; letter-spacing:-.8px; margin:12px 0 6px; }
+@media (max-width:520px){ .recht h1 { font-size:27px; } }
+.recht h2 { font-size:20px; margin:30px 0 8px; letter-spacing:-.2px; }
+.recht p, .recht li { font-size:16px; margin-bottom:8px; }
+.recht ul, .recht ol { margin:6px 0 10px 22px; }
+.recht .stand { color:var(--muted); font-size:14px; margin-bottom:10px; }
+.recht .kasten { background:var(--card); border:1px solid var(--rand); border-radius:14px; padding:16px 18px; margin:16px 0; }
+.zurueck { display:inline-block; margin-top:34px; }
+@media (prefers-reduced-motion:no-preference){ .telefon { transition:transform .6s; } .telefon:hover { transform:rotate(0deg) translateY(-4px); } }
+</style>
+
+</head>
+<body>
+<div class="wrap schmal recht">
+<header class="kopf">
+  <a class="marke" href="/"><img src="/assets/icon-96.png" alt="" width="38" height="38" />Hourlapse</a>
+  <nav><a class="sprache" href="/de/daten-loeschen.html" hreflang="de" lang="de">Deutsch</a></nav>
+</header>
+<main>
+<h1>Delete your data</h1>
+<p class="stand">Last updated: December 7, 2026 · App “Hourlapse: Time Lapse Camera” by Alexander Pfalz (Dexware)</p>
+<h2>1. Your recordings in the app</h2>
+<p>Hourlapse has no account. Frames and time-lapses are stored only on your phone – we have no access to them.</p>
+<ol>
+  <li>Open Hourlapse and tap <strong>“My time-lapses”</strong>.</li>
+  <li>Open a time-lapse and tap the <strong>trash icon</strong>, then confirm.</li>
+</ol>
+<p>Or uninstall the app – all frames are removed immediately and permanently. Videos you saved to your gallery stay there until you delete them in your gallery app. We keep nothing.</p>
+<h2>2. Purchase data at RevenueCat</h2>
+<p>Only if you try or buy Hourlapse Pro does RevenueCat process a random ID of the app installation and the purchase history (product, time, status, store transaction ID) – without name, email address or recordings.</p>
+<p>To request deletion, email <a href="mailto:support@dexware.app?subject=Delete%20data%20Hourlapse">support@dexware.app</a> with the subject “Delete data Hourlapse” and the order number from your Google Play receipt (starts with “GPA.”). Without the order number we cannot find the entry. We delete within 30 days and confirm by email.</p>
+<p>We only keep data we must retain for tax reasons (accounting records, up to 7 years). They contain no recordings.</p>
+<h2>3. Cancel a subscription</h2>
+<p>Deleting data does not cancel a subscription. Cancel Hourlapse Pro in Google Play under Profile → Payments & subscriptions → Subscriptions.</p>
+<p>More in the <a href="/privacy.html">Privacy Policy</a>.</p>
+<a class="zurueck" href="/">← Back to home</a>
+</main>
+<footer>
+  <div class="reihe">
+    <nav><a href="/imprint.html">Imprint</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:support@dexware.app">Contact</a></nav>
+    <span>© 2026 Hourlapse</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
