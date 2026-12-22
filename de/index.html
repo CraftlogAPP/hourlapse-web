@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Hourlapse – Zeitraffer-Kamera für Android</title>
-<meta name="description" content="Stunden in Sekunden: Hourlapse nimmt Zeitraffer auch bei ausgeschaltetem Bildschirm auf, sichert jedes Bild sofort und verliert keine Aufnahme. Ohne Konto, ohne Werbung." />
+<meta name="description" content="Stunden in Sekunden: Hourlapse nimmt Zeitraffer auch bei ausgeschaltetem Bildschirm auf und sichert jedes Bild sofort. Ohne Konto, ohne Werbung." />
 <meta name="theme-color" content="#0B0D10" />
 <meta name="color-scheme" content="dark" />
 <link rel="canonical" href="https://hourlapse.dexware.app/de/" />
@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Hourlapse – Zeitraffer-Kamera für Android" />
-<meta property="og:description" content="Stunden in Sekunden: Hourlapse nimmt Zeitraffer auch bei ausgeschaltetem Bildschirm auf, sichert jedes Bild sofort und verliert keine Aufnahme. Ohne Konto, ohne Werbung." />
+<meta property="og:description" content="Stunden in Sekunden: Hourlapse nimmt Zeitraffer auch bei ausgeschaltetem Bildschirm auf und sichert jedes Bild sofort. Ohne Konto, ohne Werbung." />
 <meta property="og:url" content="https://hourlapse.dexware.app/de/" />
 <meta property="og:image" content="https://hourlapse.dexware.app/assets/og.png" />
 <meta property="og:locale" content="de_DE" />
@@ -66,6 +66,8 @@ h2 { font-size:34px; line-height:1.18; letter-spacing:-.7px; font-weight:820; te
 .karte .sym { width:44px; height:44px; border-radius:12px; background:var(--or-soft); color:var(--or); display:flex; align-items:center; justify-content:center; font-size:22px; margin-bottom:14px; }
 .karte h3 { font-size:18px; font-weight:760; margin-bottom:6px; }
 .karte p { color:var(--muted); font-size:16px; }
+.karte .kb { margin:-22px -22px 18px; overflow:hidden; border-radius:17px 17px 0 0; border-bottom:1px solid var(--rand); }
+.karte .kb img { display:block; width:100%; height:auto; }
 .pro-mark { display:inline-block; font-size:11.5px; font-weight:850; color:#2A1A00; background:#FFC24D; border-radius:6px; padding:1px 6px; margin-left:6px; vertical-align:2px; }
 .bilder { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
 @media (max-width:760px){ .bilder { grid-template-columns:1fr; justify-items:center; } }
@@ -109,7 +111,7 @@ footer nav a:hover { color:var(--text); }
 .zurueck { display:inline-block; margin-top:34px; }
 @media (prefers-reduced-motion:no-preference){ .telefon { transition:transform .6s; } .telefon:hover { transform:rotate(0deg) translateY(-4px); } }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Hourlapse","operatingSystem":"Android","applicationCategory":"PhotographyApplication","description":"Stunden in Sekunden: Hourlapse nimmt Zeitraffer auch bei ausgeschaltetem Bildschirm auf, sichert jedes Bild sofort und verliert keine Aufnahme. Ohne Konto, ohne Werbung.","url":"https://hourlapse.dexware.app/de/","installUrl":"https://play.google.com/store/apps/details?id=com.hourlapse.app","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Hourlapse","operatingSystem":"Android","applicationCategory":"PhotographyApplication","description":"Stunden in Sekunden: Hourlapse nimmt Zeitraffer auch bei ausgeschaltetem Bildschirm auf und sichert jedes Bild sofort. Ohne Konto, ohne Werbung.","url":"https://hourlapse.dexware.app/de/","installUrl":"https://play.google.com/store/apps/details?id=com.hourlapse.app","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app"}}</script>
 </head>
 <body>
 <div class="wrap">
@@ -134,10 +136,10 @@ footer nav a:hover { color:var(--text); }
   <h2>Gebaut, damit nichts verloren geht</h2>
   <p class="unter">Lange Aufnahmen scheitern bei vielen Zeitraffer-Apps. Hourlapse ist um ein Versprechen herum gebaut: Deine Bilder sind sicher.</p>
   <div class="raster">
-    <div class="karte"><div class="sym">🛡️</div><h3>Jedes Bild sofort gesichert</h3><p>Jedes Bild wird gespeichert, sobald es entsteht. Wird die App beendet oder ist der Akku leer, bleiben die Bilder erhalten – du kannst das Video erstellen oder weiter aufnehmen.</p></div>
+    <div class="karte"><div class="kb"><img src="/assets/shots/de-karte-aufnahme.webp" alt="Aufnahme: 104 Bilder, etwa 3,5 Sekunden Video, läuft im Hintergrund weiter" width="760" height="500" loading="lazy" decoding="async" /></div><div class="sym">🛡️</div><h3>Jedes Bild sofort gesichert</h3><p>Jedes Bild wird gespeichert, sobald es entsteht. Wird die App beendet oder ist der Akku leer, bleiben die Bilder erhalten – du kannst das Video erstellen oder weiter aufnehmen.</p></div>
+    <div class="karte"><div class="kb"><img src="/assets/shots/de-karte-export.webp" alt="Tempo 24, 30 oder 60 Bilder je Sekunde, Qualität bis 4K, Format wählen" width="760" height="500" loading="lazy" decoding="async" /></div><div class="sym">🎬</div><h3>Direkt in die Galerie</h3><p>Videos landen unter Filme › Hourlapse in deiner Galerie, bereit zum Teilen. 24, 30 oder 60 Bilder pro Sekunde und Formate für Hochkant-Videos (9:16), Posts (4:5), quadratisch oder 16:9.</p></div>
+    <div class="karte"><div class="kb"><img src="/assets/shots/de-karte-kamera.webp" alt="Motive mit Takt, Dauer und Videolänge vor dem Start" width="760" height="500" loading="lazy" decoding="async" /></div><div class="sym">🧮</div><h3>Ergebnis vorher wissen</h3><p>Motiv wählen, etwa Wolken, Sonnenuntergang oder Pflanzen. Hourlapse zeigt, wie lang das Video wird und wie viel Speicher es braucht.</p></div>
     <div class="karte"><div class="sym">🌙</div><h3>Bildschirm aus, Akku-Sparmodus</h3><p>Die Aufnahme läuft bei ausgeschaltetem Bildschirm und im Hintergrund weiter. Bei längeren Abständen ruht die Kamera zwischen den Bildern und spart Akku.</p></div>
-    <div class="karte"><div class="sym">🎬</div><h3>Direkt in die Galerie</h3><p>Videos landen unter Filme › Hourlapse in deiner Galerie, bereit zum Teilen. 24, 30 oder 60 Bilder pro Sekunde und Formate für Hochkant-Videos (9:16), Posts (4:5), quadratisch oder 16:9.</p></div>
-    <div class="karte"><div class="sym">🧮</div><h3>Ergebnis vorher wissen</h3><p>Motiv wählen, etwa Wolken, Sonnenuntergang oder Pflanzen. Hourlapse zeigt, wie lang das Video wird und wie viel Speicher es braucht.</p></div>
     <div class="karte"><div class="sym">✨</div><h3>Flackern glätten<span class="pro-mark">PRO</span></h3><p>Gleicht Helligkeitssprünge zwischen den Bildern aus – für ruhige Sonnenuntergänge und Wolken.</p></div>
     <div class="karte"><div class="sym">🔒</div><h3>Belichtung & Schärfe sperren<span class="pro-mark">PRO</span></h3><p>Hält Licht, Schärfe und Weißabgleich ruhig – für professionelle Ergebnisse.</p></div>
     <div class="karte"><div class="sym">📐</div><h3>4K-Export<span class="pro-mark">PRO</span></h3><p>Gestochen scharfe Videos bis 4K, wenn deine Kamera es kann.</p></div>
