@@ -49,7 +49,6 @@ h1 .farbe { background:linear-gradient(90deg,#FFB078,#FF8A3D 40%,#E2558C 75%,#9C
 .lead { color:var(--muted); font-size:19px; margin:18px 0 28px; text-wrap:pretty; max-width:560px; }
 .knoepfe { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
 .knopf { display:inline-flex; align-items:center; gap:10px; background:var(--or); color:#1A0C02; font-weight:800; text-decoration:none; padding:14px 22px; border-radius:14px; font-size:17px; }
-.knopf.aus { background:var(--hoch); color:var(--muted); cursor:default; }
 .vertrauen { display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:22px; color:var(--muted); font-size:15px; }
 .vertrauen span::before { content:'✓'; color:var(--or); font-weight:800; margin-right:7px; }
 .telefon { justify-self:center; width:300px; max-width:80vw; aspect-ratio:9/19.5; border-radius:42px; padding:10px; background:#050608; box-shadow:0 0 0 1px #2A2F37, 0 30px 80px rgba(0,0,0,.6), 0 0 140px rgba(255,138,61,.12); transform:rotate(2deg); }
@@ -128,7 +127,7 @@ footer nav a:hover { color:var(--text); }
     <span class="pille">Zeitraffer-Kamera für Android</span>
     <h1>Stunden in <span class="farbe">Sekunden</span>.</h1>
     <p class="lead">Sonnenuntergänge, Wolken, Lichter der Stadt, wachsende Pflanzen. Handy hinlegen, Aufnahme starten – Hourlapse sichert jedes Bild in dem Moment, in dem es entsteht, und macht daraus ein flüssiges Video.</p>
-    <div class="knoepfe"><span class="knopf aus">Bald bei Google Play</span></div>
+    <div class="knoepfe"><a class="knopf" href="https://play.google.com/store/apps/details?id=com.hourlapse.app">Bei Google Play laden</a></div>
     <div class="vertrauen"><span>Nimmt bei dunklem Bildschirm auf</span><span>Kein Konto</span><span>Keine Werbung</span></div>
   </div>
   <div class="telefon"><img src="/assets/shots/de-01-kamera.png" alt="Hourlapse-Kamera mit Motiven und Video-Rechner" width="600" height="1333" /></div>
@@ -186,7 +185,7 @@ footer nav a:hover { color:var(--text); }
 
 <section style="text-align:center">
   <h2>Bereit für deinen ersten Zeitraffer?</h2>
-  <div class="knoepfe" style="justify-content:center;margin-top:18px"><span class="knopf aus">Bald bei Google Play</span></div>
+  <div class="knoepfe" style="justify-content:center;margin-top:18px"><a class="knopf" href="https://play.google.com/store/apps/details?id=com.hourlapse.app">Bei Google Play laden</a></div>
 </section>
 </main>
 <footer>
